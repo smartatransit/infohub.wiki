@@ -19,7 +19,7 @@ type Schedule struct {
 | field          | description |
 |----------------|-------------|
 | Destination    | The station at the end of the line, where this train is heading            |
-| Direction      | N,S,E,W            |
+| Direction      | N,E,S,W            |
 | EventTime      | The time that the event was recorded            |
 | Line           | The line which this train is on (Red, Gold, Blue, Green)            |
 | NextArrival    | The estimated time that the train will arrive at the station            |
