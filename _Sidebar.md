@@ -1,1 +1,1 @@
-Product, Features, and Discovery
+Product, Features, Bugs, and Discovery
